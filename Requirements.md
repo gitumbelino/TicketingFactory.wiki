@@ -61,15 +61,33 @@ Saving Maintenance Manager's time along the whole process of issue resolution th
 - All roles can view their own relevant data (workers see their issues, technicians see their tasks)
 ## Functional Requirements
 
-### FR-001: Issue Submission
-**Description:** [What is this feature?]
 
-**User Story:** As a [role], I want to [action] so that [benefit]
+### FR-001: Issue Submission
+
+**Description:** 
+Workers can submit issue reports about machines or other factory floor problems through a mobile-responsive form accessible via QR code.
+
+**User Story:** 
+As a **Worker**, I want to **quickly report issues from my phone or tablet** so that **maintenance can be notified immediately without me leaving the factory floor**.
 
 **Acceptance Criteria:**
-- [ ] Criterion 1
-- [ ] Criterion 2
-- [ ] Criterion 3
+- [ ] Form is accessible by scanning QR code
+- [ ] Form works on mobile phones and tablets
+- [ ] Worker can select issue type from dropdown (machine malfunction, safety hazard, etc.)
+- [ ] Worker can add text description of the issue
+- [ ] Worker can upload at least one photo to illustrate the issue
+- [ ] Form validates required fields before submission
+- [ ] Worker receives confirmation that issue was submitted successfully
+- [ ] Submission takes less than 2 minutes to complete
+- [ ] Issue is immediately saved to database
+- [ ] Manager receives email notification within 1 minute of submission
+
+**Priority:** High
+
+**Dependencies:** 
+- Database schema for Issues table
+- Email service integration
+- File upload/storage service
 
 ---
 
