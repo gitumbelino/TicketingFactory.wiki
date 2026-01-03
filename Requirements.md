@@ -65,19 +65,19 @@ Saving Maintenance Manager's time along the whole process of issue resolution th
 ### FR-001: Issue Submission
 
 **Description:** 
-Workers can submit issue reports about machines or other factory floor problems through a mobile-responsive form accessible via QR code.
+Workers can submit issue reports about machines or other factory floor problems through a mobile-responsive form accessible via QR code. 
 
 **User Story:** 
-As a **Worker**, I want to **quickly report issues from my phone or tablet** so that **maintenance can be notified immediately without me leaving the factory floor**.
+As a **Worker**, I want to **quickly report issues from my phone or tablet** so that **maintenance can be notified immediately without me leaving the factory floor or having to use alternative channels to contact either the Manager or the Maintenance Technicians**.
 
 **Acceptance Criteria:**
 - [ ] Form is accessible by scanning QR code
 - [ ] Form works on mobile phones and tablets
-- [ ] Worker can select issue type from dropdown (machine malfunction, safety hazard, etc.)
-- [ ] Worker can add text description of the issue
+- [ ] Worker can select issue type from dropdown (machine malfunction, safety hazard, structural issues)
+- [ ] Worker can add text description of the issue 
 - [ ] Worker can upload at least one photo to illustrate the issue
 - [ ] Form validates required fields before submission
-- [ ] Worker receives confirmation that issue was submitted successfully
+- [ ] Worker receives email confirmation that issue was submitted successfully
 - [ ] Submission takes less than 2 minutes to complete
 - [ ] Issue is immediately saved to database
 - [ ] Manager receives email notification within 1 minute of submission
@@ -92,7 +92,7 @@ As a **Worker**, I want to **quickly report issues from my phone or tablet** so 
 ---
 
 ### FR-002: Task Creation
-[Same structure as above]
+
 
 ---
 
