@@ -1,31 +1,64 @@
 # Requirements
 
 ## Problem Statement
-[What problem does this solve? Why does it exist?]
+Factory floor ticketing system to keep track of mechanical and structural issues along the production line and the factory's facilities.
+Saving Maintenance Manager's time along the whole process of issue resolution through conversion of issues into kanban tasks that will be assigned to technical assistance. 
+
 
 ## User Roles
 
 ### Worker
-**Responsibilities:**
-- [List what they do]
-
 **Access Level:**
-- [What they can see/do in the system]
+- Submit issues
+- Upload images
 
 ### Maintenance Manager
-**Responsibilities:**
-- [List what they do]
-
-**Access Level:**
-- [What they can see/do in the system]
+**Access Levels:**
+- View all issues and kanban
+- Create tasks from issues
+- Assign tasks to technicians
+- Move tasks between buckets/statuses
+- View all task history
+- Receives email notifications when a task is added
 
 ### Technician
-**Responsibilities:**
-- [List what they do]
-
 **Access Level:**
-- [What they can see/do in the system]
+- View assigned tasks
+- Mark tasks as complete
+- Add notes/comments to tasks
+- Receives email notifications when a task is assigned to them
 
+---
+
+## Access Control Matrix
+
+| Action | Worker | Manager | Technician |
+|--------|:------:|:-------:|:----------:|
+| **Issue Management** |
+| Submit issue | ✅ | ✅ | ✅ |
+| Upload images | ✅ | ✅ | ✅ |
+| View all issues | ❌ | ✅ | ❌ |
+| View own issues | ✅ | ✅ | ✅ |
+| **Task Management** |
+| View all tasks (kanban) | ❌ | ✅ | ❌ |
+| View assigned tasks | ❌ | ✅ | ✅ |
+| Create task from issue | ❌ | ✅ | ❌ |
+| Assign task to technician | ❌ | ✅ | ❌ |
+| Move task between statuses | ❌ | ✅ | ❌ |
+| Mark task as complete | ❌ | ❌ | ✅ |
+| Add notes/comments | ❌ | ✅ | ✅ |
+| View task history | ❌ | ✅ | ✅ |
+| **Notifications** |
+| Receive issue submitted email | ❌ | ✅ | ❌ |
+| Receive task assigned email | ❌ | ❌ | ✅ |
+| Receive task completed email | ❌ | ✅ | ❌ |
+
+## Notes
+
+- **Workers** can submit issues from anywhere (mobile/tablet via QR code)
+- **Managers** have full visibility and control over the issue-to-task workflow
+- **Technicians** have focused access to only their assigned work
+- All roles can view their own relevant data (workers see their issues, technicians see their tasks)
 ## Functional Requirements
 
 ### FR-001: Issue Submission
