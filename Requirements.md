@@ -38,7 +38,7 @@ Saving Maintenance Manager's time along the whole process of issue resolution th
 | Submit issue | ✅ | ✅ | ✅ |
 | Upload images | ✅ | ✅ | ✅ |
 | View all issues | ❌ | ✅ | ❌ |
-| View own issues | ✅ | ✅ | ✅ |
+| View own issues | ❌ | ✅ | ✅ |
 | **Task Management** |
 | View all tasks (kanban) | ❌ | ✅ | ❌ |
 | View assigned tasks | ❌ | ✅ | ✅ |
