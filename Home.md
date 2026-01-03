@@ -5,11 +5,11 @@
 
 ## Quick Links
 - [Requirements](Requirements) 
-- [Architecture](Architecture)(todo)
-- [Database Design](Database-Design)(todo)
-- [API Documentation](API-Documentation)(todo)
-- [User Guides](User-Guides)(todo)
-- [Setup Instructions](Setup-Instructions)(todo)
+- [Architecture (todo)](Architecture)
+- [Database Design (todo)](Database-Design)
+- [API Documentation (todo)](API-Documentation)
+- [User Guides (todo) ](User-Guides)
+- [Setup Instructions (todo)](Setup-Instructions)
 
 ## Tech Stack
 - **Frontend:** React
