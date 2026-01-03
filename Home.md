@@ -4,12 +4,12 @@
 [2-3 sentence description of what this project does]
 
 ## Quick Links
-- [Requirements](Requirements)
-- [Architecture](Architecture)
-- [Database Design](Database-Design)
-- [API Documentation](API-Documentation)
-- [User Guides](User-Guides)
-- [Setup Instructions](Setup-Instructions)
+- [Requirements](Requirements) 
+- [Architecture](Architecture)(todo)
+- [Database Design](Database-Design)(todo)
+- [API Documentation](API-Documentation)(todo)
+- [User Guides](User-Guides)(todo)
+- [Setup Instructions](Setup-Instructions)(todo)
 
 ## Tech Stack
 - **Frontend:** React
