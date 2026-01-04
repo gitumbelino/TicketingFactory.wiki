@@ -1,21 +1,33 @@
-# Factory Floor Issue Tracking System
+# Factory Issue Tracker
 
-## Overview
-[2-3 sentence description of what this project does]
+Full-stack factory maintenance issue tracking system with Trello integration.
 
-## Quick Links
-- [Requirements](Requirements) 
-- [Architecture (todo)](Architecture)
-- [Database Design (todo)](Database-Design)
-- [API Documentation (todo)](API-Documentation)
-- [User Guides (todo) ](User-Guides)
-- [Setup Instructions (todo)](Setup-Instructions)
+## Quick Overview
+Workers submit issues via mobile → Manager gets email → Creates task in Trello → Assigns to technician → Task completed → Manager notified
 
 ## Tech Stack
 - **Frontend:** React
-- **Backend:** Java Spring Boot
-- **Database:** PostgreSQL
-- **Services:** SendGrid (email), AWS S3/Cloudinary (file storage)
+- **Backend:** Java Spring Boot  
+- **Database:** PostgreSQL (Railway)
+- **Integrations:** Trello API, SendGrid
+- **Deployment:** Railway
 
-## Project Status
-[Current phase, what's done, what's next]
+## Features
+✅ Mobile-responsive issue submission (QR code access)  
+✅ Image upload for issues  
+✅ Automatic Trello task creation  
+✅ Email notifications (SendGrid)  
+✅ Webhook processing for real-time updates  
+✅ JWT authentication with role-based access  
+
+## User Roles
+- **Worker:** Submit issues, upload images
+- **Manager:** View all issues, create/assign tasks in Trello
+- **Technician:** Complete assigned tasks
+
+## Documentation
+- [Requirements & Features](Requirements)
+- [Setup Instructions](Setup)
+
+## Project Timeline
+8 weeks | Solo developer | Portfolio project
